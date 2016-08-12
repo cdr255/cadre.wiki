@@ -3,7 +3,7 @@
 *Last Updated: 2016-08-11*
 
 1. <strike>Implement Character Data Structure.</strike>
-2. Implement Exporting single character to a CSV file.
+2. <strike>Implement Exporting single character to a CSV file.</strike>
 3. Implement Importing single character from a CSV file.
 4. Encapsulate all features into single class, removing hardcoded character.
 5. Implement Single-Step Quest Data Structure.
