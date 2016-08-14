@@ -1,7 +1,8 @@
 # Roadmap
 
-*Last Updated: 2016-08-11*
+*Last Updated: 2016-08-14*
 
+## Basics
 1. <strike>Implement Character Data Structure.</strike>
 2. <strike>Implement Exporting single character to a CSV file.</strike>
 3. <strike>Implement Importing single character from a CSV file.</strike>
